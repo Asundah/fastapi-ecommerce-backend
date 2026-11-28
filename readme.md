@@ -2,7 +2,7 @@
 
 A robust, production-ready REST API for an e-commerce platform, built with **FastAPI**, **SQLAlchemy**, and **PostgreSQL**. Features a full shopping cart system and **M-Pesa STK Push** payment integration.
 
-**🔴 Live API Docs:** [https://techhub-backend.onrender.com/docs](https://techhub-backend.onrender.com/docs) *(Update with your Render URL)*
+**🔴 Live API Docs:** [https://techhub-backend-nnma.onrender.com/]
 
 ## ✨ Features
 - 🗄️ **PostgreSQL Database:** Hosted on Neon for reliable data persistence.
